@@ -6,7 +6,7 @@ window.expressionsData = [
     "meaning": "만취하다",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@ window.expressionsData = [
     "meaning": "그럴 기분 아니야(여성스러운 말투)",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@ window.expressionsData = [
     "meaning": "숙취",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@ window.expressionsData = [
     "meaning": "술 마시러 가자",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@ window.expressionsData = [
     "meaning": "별일 아니야",
     "example": "It's not a big deal의 약자",
     "has_example": true,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@ window.expressionsData = [
     "meaning": "그런 것 같아",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 7,
@@ -60,25 +60,25 @@ window.expressionsData = [
     "meaning": "뭐가 어때서요?",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 8,
     "unit": "Learning English 36",
     "expression": "Leave me alone",
-    "meaning": "나좀가만뇌뒤",
+    "meaning": "나 좀 가만히 놔둬",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 9,
     "unit": "Learning English 36",
     "expression": "I stayed up all night",
-    "meaning": "밤을 꼬박 새우다",
+    "meaning": "밤을 꼬박 세우다",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 10,
@@ -87,25 +87,25 @@ window.expressionsData = [
     "meaning": "놀아야할 때야, 파티 할 때야",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 11,
     "unit": "Learning English 36",
     "expression": "Watch your language",
-    "meaning": "말조심해",
+    "meaning": "말 조심해",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 12,
     "unit": "Learning English 36",
     "expression": "Watch your tongue (mouth)",
-    "meaning": "말조심해",
+    "meaning": "말 조심해",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 13,
@@ -114,7 +114,7 @@ window.expressionsData = [
     "meaning": "명심할게",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 14,
@@ -123,7 +123,7 @@ window.expressionsData = [
     "meaning": "몇 번을 말해야 알아들어?",
     "example": null,
     "has_example": false,
-    "last_modified": 1795764700.7031505
+    "last_modified": 1795764859.8222826
   },
   {
     "id": 15,
